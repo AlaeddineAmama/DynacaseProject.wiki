@@ -1,0 +1,11 @@
+# Welcome to the DynacaseProject wiki!
+## Dynacase est une plateforme open source pour développer des applications métier.
+### Dynacase permet de créer rapidement des applications métier sur mesure, performantes, hébergées au choix sur vos serveurs ou dans le Cloud. Dynacase est le socle idéal pour créer des applications spécifiques nécessitant les dernières avancées technologiques en gestion de l'information, workflow, sécurité des données, mobilité et fonctionnement offline.
+
+## Dynacase vous permet d’accélérer le développement et le déploiement de vos applications métier
+## Développer des applications métier selon ses besoins spécifiques.
+### Dynacase constitue une solution alternative aux progiciels de gestion, ERP et logiciels sur étagère. Que ce soit pour les ressources humaines, le système de management QHSE ou le traitement des dossiers, vous pouvez créer, maintenir et gérer des applications d'entreprise robustes et évolutives, et ce, quelque soit votre secteur d'activité. 
+## Développer des applications métier collaboratives sans négliger la sécurité.
+### Utiliser Dynacase permet un gain de temps en phase de développement et de déploiement. Ce gain est apporté notamment par le moteur de workflow intégré à la plateforme qui permet par simple déclaration PHP de reproduire les processus métier, dont les circuits de validation, à l'identique du terrain. Les outils intégrés à Dynacase permettent une mise en production et une administration simplifiée. Avec Dynacase, le développeur configure des modules prêts à l'emploi pour la gestion des accès, la gestion des droits, la traçabilité et la confidentialité des données. 
+## Quel type d'application métier puis-je développer avec Dynacase ?
+### Aujourd'hui toutes les organisations créent des applications. Les applications connectent les utilisateurs, les usagers, les clients et les partenaires. Les applications métier permettent de rationaliser, d'automatiser et de rendre mobile les processus métier. Une application métier permet de répondre aux besoins spécifiques du métier, d'en organiser les activités au travers de workflow, de structurer l'information au sein de formulaires et d'automatiser les tâches répétitives. Tous les besoins métier peuvent être adressés avec Dynacase. 
